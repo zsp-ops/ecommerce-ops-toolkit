@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-ops-toolkit"
+version = "1.0.0"
+description = "Dependency-free ecommerce operations analytics: metrics, two-method month forecasting, anomaly detection, inventory alerts, ABC segmentation, and self-contained reports."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["ecommerce", "analytics", "forecasting", "inventory", "roi"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business",
+]
+
+[project.scripts]
+ecommerce-ops = "ecommerce_ops.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
